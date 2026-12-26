@@ -91,3 +91,12 @@ footer {
         font-size: 28px;
     }
 }
+#resume {
+    text-align: center;
+    background: #f8eaff;
+}
+
+#resume p {
+    margin: 10px;
+    font-size: 16px;
+}

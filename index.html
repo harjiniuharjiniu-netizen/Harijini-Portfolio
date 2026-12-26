@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Welcome to my beautiful photo gallery</p>
+    </header>
+
+    <div class="gallery">
+        <img src="https://picsum.photos/id/1015/500/350" onclick="openImage(0)">
+        <img src="https://picsum.photos/id/1018/500/350" onclick="openImage(1)">
+        <img src="https://picsum.photos/id/1025/500/350" onclick="openImage(2)">
+        <img src="https://picsum.photos/id/1035/500/350" onclick="openImage(3)">
+        <img src="https://picsum.photos/id/1043/500/350" onclick="openImage(4)">
+        <img src="https://picsum.photos/id/1069/500/350" onclick="openImage(5)">
+    </div>
+
+    <div class="lightbox" id="lightbox">
+        <button onclick="closeImage()">X</button>
+        <button onclick="changeImage(-1)">❮</button>
+        <img id="largeImage">
+        <button onclick="changeImage(1)">❯</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
